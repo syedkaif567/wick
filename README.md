@@ -4,10 +4,18 @@ A personal crypto charting terminal that runs entirely in the browser using live
 
 ![HTML](https://img.shields.io/badge/HTML-vanilla-orange) ![JS](https://img.shields.io/badge/JavaScript-no%20build-yellow) ![Data](https://img.shields.io/badge/data-Binance%20public%20API-f0b90b)
 
+**Live demo → https://syedkaif567.github.io/wick/**
+
+![Chart view](screenshots/chart.jpg)
+
+| Liquidation heatmap | Market overview |
+|---|---|
+| ![Liquidations](screenshots/liquidations.jpg) | ![Market](screenshots/market.jpg) |
+
 ## Run it
 
 - **Locally:** download or clone the repo and double-click `index.html`. It opens in Chrome or Edge.
-- **Online:** open the GitHub Pages link in the repo's *About* section.
+- **Online:** https://syedkaif567.github.io/wick/ (no install).
 
 If charts show "Could not load data", Binance is blocked on your network. A VPN fixes it.
 
